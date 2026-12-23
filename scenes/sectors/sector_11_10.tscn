@@ -1,0 +1,21 @@
+[gd_scene load_steps=5 format=3 uid="uid://omni_sector_11_10"]
+
+[ext_resource type="Script" path="res://scripts/sectors/sector_11_10_logic.gd" id="1_sector_gd"]
+[ext_resource type="PackedScene" path="res://assets/models/architecture_landmark_4k.glb" id="2_env_glb"]
+[ext_resource type="PackedScene" path="res://scenes/machine_beast.tscn" id="3_boss"]
+
+[sub_resource type="WorldBoundaryShape3D" id="SectorCol_11_10"]
+
+[node name="Sector_11_10" type="Node3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -256)
+script = ExtResource("1_sector_gd")
+
+[node name="SectorEnvGLB" parent="." instance=ExtResource("2_env_glb")]
+
+[node name="SectorCollider" type="StaticBody3D" parent="."]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="SectorCollider"]
+shape = SubResource("SectorCol_11_10")
+
+[node name="SectorMachinePatrol" parent="." instance=ExtResource("3_boss")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24, 0, -18)

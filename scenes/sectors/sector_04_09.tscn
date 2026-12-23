@@ -1,0 +1,17 @@
+[gd_scene load_steps=4 format=3 uid="uid://omni_sector_04_09"]
+
+[ext_resource type="Script" path="res://scripts/sectors/sector_04_09_logic.gd" id="1_sector_gd"]
+[ext_resource type="PackedScene" path="res://assets/models/architecture_landmark_4k.glb" id="2_env_glb"]
+
+[sub_resource type="WorldBoundaryShape3D" id="SectorCol_04_09"]
+
+[node name="Sector_04_09" type="Node3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1792, 0, -512)
+script = ExtResource("1_sector_gd")
+
+[node name="SectorEnvGLB" parent="." instance=ExtResource("2_env_glb")]
+
+[node name="SectorCollider" type="StaticBody3D" parent="."]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="SectorCollider"]
+shape = SubResource("SectorCol_04_09")

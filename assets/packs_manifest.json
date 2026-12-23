@@ -1,0 +1,72 @@
+{
+  "title": "Street Legends: San Andreas",
+  "targetTotalGb": 10,
+  "androidApkSplitStrategy": "Modular PCK + Asset Delivery (Bypass 2GB APK ZIP Limit)",
+  "coreApkPackage": {
+    "file": "Street_Legends:_San_Andreas.apk",
+    "estimatedSizeGb": 1.6,
+    "includes": [
+      "Godot 4.3 Engine Runtime",
+      "C++ libomni_physics.arm64.so",
+      "Starter Sector & Core HUD"
+    ]
+  },
+  "streamingRegionPacks": [
+    {
+      "id": "region_01",
+      "fileName": "user://packs/region_01.pck",
+      "estimatedSizeGb": 1.05,
+      "sectorsCovered": "66 modular .tscn sectors",
+      "compression": "ASTC 4K PBR"
+    },
+    {
+      "id": "region_02",
+      "fileName": "user://packs/region_02.pck",
+      "estimatedSizeGb": 1.05,
+      "sectorsCovered": "66 modular .tscn sectors",
+      "compression": "ASTC 4K PBR"
+    },
+    {
+      "id": "region_03",
+      "fileName": "user://packs/region_03.pck",
+      "estimatedSizeGb": 1.05,
+      "sectorsCovered": "66 modular .tscn sectors",
+      "compression": "ASTC 4K PBR"
+    },
+    {
+      "id": "region_04",
+      "fileName": "user://packs/region_04.pck",
+      "estimatedSizeGb": 1.05,
+      "sectorsCovered": "66 modular .tscn sectors",
+      "compression": "ASTC 4K PBR"
+    },
+    {
+      "id": "region_05",
+      "fileName": "user://packs/region_05.pck",
+      "estimatedSizeGb": 1.05,
+      "sectorsCovered": "66 modular .tscn sectors",
+      "compression": "ASTC 4K PBR"
+    },
+    {
+      "id": "region_06",
+      "fileName": "user://packs/region_06.pck",
+      "estimatedSizeGb": 1.05,
+      "sectorsCovered": "66 modular .tscn sectors",
+      "compression": "ASTC 4K PBR"
+    },
+    {
+      "id": "region_07",
+      "fileName": "user://packs/region_07.pck",
+      "estimatedSizeGb": 1.05,
+      "sectorsCovered": "66 modular .tscn sectors",
+      "compression": "ASTC 4K PBR"
+    },
+    {
+      "id": "region_08",
+      "fileName": "user://packs/region_08.pck",
+      "estimatedSizeGb": 1.05,
+      "sectorsCovered": "66 modular .tscn sectors",
+      "compression": "ASTC 4K PBR"
+    }
+  ]
+}

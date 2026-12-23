@@ -1,0 +1,24 @@
+[gd_scene load_steps=4 format=3 uid="uid://omni_vehicle_secondary"]
+
+[ext_resource type="Script" path="res://scripts/vehicle_controller.gd" id="1_veh2_gd"]
+[ext_resource type="PackedScene" path="res://assets/models/vehicle_secondary_4k.glb" id="2_veh2_glb"]
+
+[sub_resource type="ConvexPolygonShape3D" id="Veh2ChassisCol_01"]
+points = PackedVector3Array(-1.05, 0.35, -2.3, 1.05, 0.35, -2.3, -1.05, 0.35, 2.3, 1.05, 0.35, 2.3, -0.95, 1.85, -1.8, 0.95, 1.85, -1.8, -0.95, 1.85, 1.4, 0.95, 1.85, 1.4)
+
+[node name="SecondaryVehicle" type="OmniVehicleSoftBody"]
+mass = 2150.0
+continuous_cd = true
+script = ExtResource("1_veh2_gd")
+
+[node name="ChassisCollision" type="CollisionShape3D" parent="."]
+shape = SubResource("Veh2ChassisCol_01")
+
+[node name="SecondaryVehicleGLB" parent="." instance=ExtResource("2_veh2_glb")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+
+[node name="LeftDoorHinge" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.02, 1.0, 0.65)
+
+[node name="RightDoorHinge" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.02, 1.0, 0.65)

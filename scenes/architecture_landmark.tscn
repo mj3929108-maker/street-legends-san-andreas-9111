@@ -1,0 +1,21 @@
+[gd_scene load_steps=5 format=3 uid="uid://omni_architecture_landmark"]
+
+[ext_resource type="PackedScene" path="res://assets/models/architecture_landmark_4k.glb" id="1_building_glb"]
+[ext_resource type="PackedScene" path="res://assets/models/nature_foliage_4k.glb" id="2_foliage_glb"]
+[ext_resource type="PackedScene" path="res://assets/models/world_props_4k.glb" id="3_prop_glb"]
+
+[sub_resource type="ConvexPolygonShape3D" id="LandmarkCol_01"]
+points = PackedVector3Array(-14, 0, -14, 14, 0, -14, -14, 0, 14, 14, 0, 14, -14, 24, -14, 14, 24, -14, -14, 24, 14, 14, 24, 14)
+
+[node name="ArchitectureLandmark" type="StaticBody3D"]
+
+[node name="LandmarkCollision" type="CollisionShape3D" parent="."]
+shape = SubResource("LandmarkCol_01")
+
+[node name="BuildingGLB" parent="." instance=ExtResource("1_building_glb")]
+
+[node name="FoliageClusterGLB" parent="." instance=ExtResource("2_foliage_glb")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18.0, 0.0, 6.0)
+
+[node name="WorldPropPackGLB" parent="." instance=ExtResource("3_prop_glb")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.0, 0.0, 12.0)

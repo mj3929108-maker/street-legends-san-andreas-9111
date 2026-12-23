@@ -1,0 +1,21 @@
+[gd_scene load_steps=5 format=3 uid="uid://omni_sector_22_03"]
+
+[ext_resource type="Script" path="res://scripts/sectors/sector_22_03_logic.gd" id="1_sector_gd"]
+[ext_resource type="PackedScene" path="res://assets/models/architecture_landmark_4k.glb" id="2_env_glb"]
+[ext_resource type="PackedScene" path="res://scenes/npc_squad.tscn" id="3_npc"]
+
+[sub_resource type="WorldBoundaryShape3D" id="SectorCol_22_03"]
+
+[node name="Sector_22_03" type="Node3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2816, 0, -2048)
+script = ExtResource("1_sector_gd")
+
+[node name="SectorEnvGLB" parent="." instance=ExtResource("2_env_glb")]
+
+[node name="SectorCollider" type="StaticBody3D" parent="."]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="SectorCollider"]
+shape = SubResource("SectorCol_22_03")
+
+[node name="SectorNpcPatrol" parent="." instance=ExtResource("3_npc")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14, 0, 16)

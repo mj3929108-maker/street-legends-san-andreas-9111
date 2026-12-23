@@ -1,0 +1,34 @@
+[gd_scene load_steps=5 format=3 uid="uid://omni_machine_beast"]
+
+[ext_resource type="Script" path="res://scripts/machine_creature_ai.gd" id="1_machine_gd"]
+[ext_resource type="PackedScene" path="res://assets/models/boss_apex_4k.glb" id="2_boss_glb"]
+
+[sub_resource type="CapsuleShape3D" id="BossBodyCol_01"]
+radius = 2.4
+height = 6.8
+
+[sub_resource type="ConvexPolygonShape3D" id="ArmorPlateCol_01"]
+points = PackedVector3Array(-0.65, -0.45, -0.25, 0.65, -0.45, -0.25, -0.65, 0.45, 0.25, 0.65, 0.45, 0.25)
+
+[node name="MachineBeast" type="CharacterBody3D"]
+script = ExtResource("1_machine_gd")
+
+[node name="BossCollision" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.4, 0)
+shape = SubResource("BossBodyCol_01")
+
+[node name="MachineGLB" parent="." instance=ExtResource("2_boss_glb")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+
+[node name="Skeleton3D" type="Skeleton3D" parent="MachineGLB"]
+
+[node name="WeakPointArmorMount" type="BoneAttachment3D" parent="MachineGLB/Skeleton3D"]
+bone_name = &"Spine2"
+
+[node name="DetachableArmorPlate" type="RigidBody3D" parent="MachineGLB/Skeleton3D/WeakPointArmorMount"]
+mass = 185.0
+continuous_cd = true
+freeze = true
+
+[node name="ArmorCollision" type="CollisionShape3D" parent="MachineGLB/Skeleton3D/WeakPointArmorMount/DetachableArmorPlate"]
+shape = SubResource("ArmorPlateCol_01")

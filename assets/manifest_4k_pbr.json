@@ -1,0 +1,293 @@
+{
+  "project": "Street Legends: San Andreas",
+  "worldScale": "massive_aaa",
+  "estimatedSizeGb": 10,
+  "strictAntiCubePolicy": true,
+  "assets": [
+    {
+      "id": "asset-veh-glb",
+      "category": "vehicle",
+      "name": "1962_-_Glitched_Custom_Classic_Lowride.glb",
+      "resPath": "res://assets/models/vehicle_hero_4k.glb",
+      "source": "Sketchfab API",
+      "externalUid": "a4703474bf024d1f80a8f0588e469c54",
+      "tripoTaskId": "",
+      "resolution": "4K",
+      "polyCount": 499954,
+      "boundingBoxMeters": [
+        2.1,
+        1.9,
+        4.7
+      ],
+      "rotationFixedDeg": 180,
+      "colliderGenerated": "VehicleBody3D",
+      "downloadUrl": "https://sketchfab-prod-media.s3.amazonaws.com/archives/a4703474bf024d1f80a8f0588e469c54/glb/03b135313cac483192092cee4565a403/1962_-_glitched_custom_classic_lowrider.glb?AWSAccessKeyId=ASIAZ4EAQ242MF5PKGTM&Signature=IbwcnJHIVIiVQVZL8QcmyyypDgg%3D&x-amz-security-token=IQoJb3JpZ2luX2VjEIX%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCWV1LXdlc3QtMSJGMEQCIDCP2Za0WWuJJ7%2B3E71n047BXK2Vm4oRT0SnLYzg5zZWAiA8BKYnkx6UwAJy8NmBJ7UWK%2BkSxPPevpNSeBKp15OelCrBBQhNEAAaDDY3ODg3NDM3MTg5MiIMdU6O9GAKg6A%2BwhGZKp4FyGvjJBVjycDeG8oFYOUaoP7048vdkYD6p3OjRqxWecR%2FKGspc8iw2SE4nJep5UwfukcDvsed0j%2Fn6sAGrrccOENw0Ladx5f%2B2PF8Ire67654Qwwd6SjUyoZu29eugngziPSxvzec1SW%2FBv77s9Jnx4Yf1B%2Bi%2BQPIKQeGZdOKGetK7cDK5GZj76KTWylPf0tavzjfi5p5sSGx8h7mMSu%2B5NSId%2ByZodCN3%2FuR3axZhbLDuXcGzaBz5sj6WMYGG6QKhATE6hOmIozBG80CD28PPwkxORYt2oRKWwnXXLefQxO7yCppIZIiT1B62vPRKbGe8ZXQGcJxdbjkXY4M3enROyDYhLRvPua37EY1nbBlug68vnSn8suQLSfLy0dtk641lwbdt67NmMaqB%2BxVbsvKQ3zr3GuO6Gz4L2pBGGG52j9%2BF8yq1AE6e0nLyQlf67canoB%2FDpZ3oC5a5tdB08tq9NUmj4H6efiSGfHmQ%2FdFGQgmsAxdOtvYixVelEAzW7TKSDlThu3Mu7Wt9FJ7Q046DzznhBZ1JKCcNZWhMWku0hWjBsx2MkA1QL%2F5lS%2Bm0tTnxPWG4uue7UY9juygA5vKvgB7K0vvySCVKV6KIN3estUqjV2cvoDb9Ilve0BKC7j95XCwkzJ8F%2FurO4eHk8LvWQHTFcjOwrA0XpNhJHjO%2F3LyMGstsh3RGshUBQ2UNVrgkmmu9%2FbDFyBt7LQtW5YLcuPqRcXMJtB4eJHvZFEo5q4orNMI40IFc8FLiBFegQZwsk3yTm4CLVRyVtvDqCI9%2BJDfuIcWIKQLvncXdM8W3LLpBvCXLPlnLk8V0Q2G0bsBIHnK%2BD20PX5C%2FVet8eQKPCtfKWLrOMZZbZm4Yh0dZhJZ2vcBeWPRA3u9GxIYFTCd2rDZBjqjASsOUghu9cqXG0jGhKKSLn7dtu1i8LSNrsAw3W3Nd%2FpqcSrQVxQJw%2FFxq1n8%2BHGqy1zkdozBkM1uRLyAfDmTBL2nyibl1pd%2BFlkV4APqba55u8e51OafTS0oh%2Fh9Prd9gL9aVO0bnlyHQiWXwqNO3X%2F4Atwpb1gcySsjsd9VPW5%2FWKFsMNmx8dsxspMCm1LseNiEA%2Bdu19dU45a5tV6bLpco%2Fhs%3D&Expires=1798060907"
+    },
+    {
+      "id": "asset-veh-alt-glb",
+      "category": "vehicle_alt",
+      "name": "Porsche_992_GT3_RS_3D_Model_2026_Sport.glb",
+      "resPath": "res://assets/models/vehicle_secondary_4k.glb",
+      "source": "Sketchfab API",
+      "externalUid": "c26d2ef7f64e47a6bb1a0f559f5e3207",
+      "tripoTaskId": "",
+      "resolution": "4K",
+      "polyCount": 1721938,
+      "boundingBoxMeters": [
+        2,
+        1.8,
+        4.5
+      ],
+      "rotationFixedDeg": 180,
+      "colliderGenerated": "VehicleBody3D",
+      "downloadUrl": "https://sketchfab-prod-media.s3.amazonaws.com/archives/c26d2ef7f64e47a6bb1a0f559f5e3207/glb/4c64bd2eb5414c7292d151402c1fb7db/porsche_992_gt3_rs_3d_model_2026_sports_car.glb?AWSAccessKeyId=ASIAZ4EAQ242MF5PKGTM&Signature=%2FqqNXslLAuDvg8Vjd9G9UnOTYJM%3D&x-amz-security-token=IQoJb3JpZ2luX2VjEIX%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCWV1LXdlc3QtMSJGMEQCIDCP2Za0WWuJJ7%2B3E71n047BXK2Vm4oRT0SnLYzg5zZWAiA8BKYnkx6UwAJy8NmBJ7UWK%2BkSxPPevpNSeBKp15OelCrBBQhNEAAaDDY3ODg3NDM3MTg5MiIMdU6O9GAKg6A%2BwhGZKp4FyGvjJBVjycDeG8oFYOUaoP7048vdkYD6p3OjRqxWecR%2FKGspc8iw2SE4nJep5UwfukcDvsed0j%2Fn6sAGrrccOENw0Ladx5f%2B2PF8Ire67654Qwwd6SjUyoZu29eugngziPSxvzec1SW%2FBv77s9Jnx4Yf1B%2Bi%2BQPIKQeGZdOKGetK7cDK5GZj76KTWylPf0tavzjfi5p5sSGx8h7mMSu%2B5NSId%2ByZodCN3%2FuR3axZhbLDuXcGzaBz5sj6WMYGG6QKhATE6hOmIozBG80CD28PPwkxORYt2oRKWwnXXLefQxO7yCppIZIiT1B62vPRKbGe8ZXQGcJxdbjkXY4M3enROyDYhLRvPua37EY1nbBlug68vnSn8suQLSfLy0dtk641lwbdt67NmMaqB%2BxVbsvKQ3zr3GuO6Gz4L2pBGGG52j9%2BF8yq1AE6e0nLyQlf67canoB%2FDpZ3oC5a5tdB08tq9NUmj4H6efiSGfHmQ%2FdFGQgmsAxdOtvYixVelEAzW7TKSDlThu3Mu7Wt9FJ7Q046DzznhBZ1JKCcNZWhMWku0hWjBsx2MkA1QL%2F5lS%2Bm0tTnxPWG4uue7UY9juygA5vKvgB7K0vvySCVKV6KIN3estUqjV2cvoDb9Ilve0BKC7j95XCwkzJ8F%2FurO4eHk8LvWQHTFcjOwrA0XpNhJHjO%2F3LyMGstsh3RGshUBQ2UNVrgkmmu9%2FbDFyBt7LQtW5YLcuPqRcXMJtB4eJHvZFEo5q4orNMI40IFc8FLiBFegQZwsk3yTm4CLVRyVtvDqCI9%2BJDfuIcWIKQLvncXdM8W3LLpBvCXLPlnLk8V0Q2G0bsBIHnK%2BD20PX5C%2FVet8eQKPCtfKWLrOMZZbZm4Yh0dZhJZ2vcBeWPRA3u9GxIYFTCd2rDZBjqjASsOUghu9cqXG0jGhKKSLn7dtu1i8LSNrsAw3W3Nd%2FpqcSrQVxQJw%2FFxq1n8%2BHGqy1zkdozBkM1uRLyAfDmTBL2nyibl1pd%2BFlkV4APqba55u8e51OafTS0oh%2Fh9Prd9gL9aVO0bnlyHQiWXwqNO3X%2F4Atwpb1gcySsjsd9VPW5%2FWKFsMNmx8dsxspMCm1LseNiEA%2Bdu19dU45a5tV6bLpco%2Fhs%3D&Expires=1798060907"
+    },
+    {
+      "id": "asset-char-glb",
+      "category": "character",
+      "name": "harley_quinn.glb",
+      "resPath": "res://assets/models/operator_ik_4k.glb",
+      "source": "Sketchfab API",
+      "externalUid": "ddc9330d6ed1444ebb2c9565cfa5e7f4",
+      "tripoTaskId": "",
+      "resolution": "4K",
+      "polyCount": 83367,
+      "boundingBoxMeters": [
+        0.8,
+        1.82,
+        0.5
+      ],
+      "rotationFixedDeg": 180,
+      "colliderGenerated": "CharacterBody3D",
+      "downloadUrl": "https://sketchfab-prod-media.s3.amazonaws.com/archives/ddc9330d6ed1444ebb2c9565cfa5e7f4/glb/0fd9d55445064453bd4d98dd159b4303/harley_quinn.glb?AWSAccessKeyId=ASIAZ4EAQ242J33P52WE&Signature=LrdKrWPmXcn1%2Bx9ICZGouBeqpnI%3D&x-amz-security-token=IQoJb3JpZ2luX2VjEIT%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCWV1LXdlc3QtMSJHMEUCIQCRZ6%2BE5ALF2qXQw%2B7qm8I0Cgs6K7Fgy1IkqpuJSqJVNwIgIhvsW4JvwlQZiF1SF7cXQLXRug%2BCYWQ7q5y1cVlY4OgqwAUITRAAGgw2Nzg4NzQzNzE4OTIiDP2QQmCpLg9%2BRFIOACqdBdY1iARHizEYQTPYqyHPHeHc6ULgfmGQYhbpYtAb%2FvDPBvI6z3Lt1FKgw4mrBb3P%2FnHKYecjkiZdJJ8bKcqvKsOpdgH2GsI%2FtQdrS4%2FXir05rwyyscEgXVb9v1PJ6lSGf2lpIPkdgVs5%2BhzTauhB4jcyILkF9nkW7BNl8LOAFUicGnc%2FlDHfSjXw9kLthh%2FCjbfqkfzGxlL7qstMU0%2FRbtA9DmQR4FRIhcs0jyYfCQCvobAv8urQUEge4rTsdZncUJdM3made28mHKHcPp18Wuq84J7QRuPerSuMOxh1KAEH2LJthxYrPejhoHOLYWMjXMXriYU5c69cpWJ2xTzur0hceMgNNXOqAF3B%2FazcQ3fkw2FeWZEyS4gYcNBcUsnWAht5Gg%2Bbm8N6pO9vHlVrnuwJtUsXTscZiOm1EknC7NKPfYe8qwSiJ%2FqaWjoBPdmoNtZInOBKQ7e2QPQPIAC%2FZHAaeIeZSHTUjF6Xjprx39KbnCSiWZ%2FLlsWavtZHL2aq4HOdKgDetz3nwfpVX%2B%2BwChRdpo1JEJzTmbzSQjkpTKqJiNYcbxB6wOGcZz2DU0DWD7iJzwTwWpV%2FSZaWRPBNw4w4oJQUzJlR9kkvlBRsGFztOyHxq4wjCigrTCQNwD60kqwMUD1J1i4X3ZUOxRe4N0ujZ0VtSQgukJ0vgdkH1i58%2BbMOdCW7dVHQifGVE9dPVjZ0TEqRrbJOGo2CkW3J%2F7%2FlBMhH%2B%2FzMpffDTBWjuL3tlvaT7f%2F6qUqqlirR9lKnRegB8rwqmiax072W1%2FxbojVUAN7XCfynl9N314EEeu4fZxKxhO7XjAvHTPUS4tbM9xchwlxpSNNXpSVZrpmFYSfmn8YSmeRJDCam7vM15VRkTpN%2FkzXSHwpeq0jU7jCh1LDZBjqiAYMPEUZYSzcfGAYRIYHYgIQFPdhPJcsX%2F6ytOnfuarJsMjQJyDbawDkT5jX1jG7qxsBS2dDzutnoZDKXht1gl9hM43iBQrQPuvXrBrc8c3FB%2Bpwem6ucdU6%2BMQfqIGdqDN3KlglhxLbRbh%2BmWH0E3hXBxAX3QUb%2F6Gg4Bb0%2F7P2mQwdc16f9OpKhxTKdvR%2FI5mvT1UmeLA%2FlVV%2BJQsUpdNRC6g%3D%3D&Expires=1798060907"
+    },
+    {
+      "id": "asset-npc-glb",
+      "category": "npc",
+      "name": "S_W_A_T_Operator-_4k_Followers_Special.glb",
+      "resPath": "res://assets/models/npc_squad_4k.glb",
+      "source": "Sketchfab API",
+      "externalUid": "f6923917c8014578b1c1cb2b4c249268",
+      "tripoTaskId": "",
+      "resolution": "4K",
+      "polyCount": 71818,
+      "boundingBoxMeters": [
+        0.8,
+        1.8,
+        0.5
+      ],
+      "rotationFixedDeg": 180,
+      "colliderGenerated": "CharacterBody3D",
+      "downloadUrl": "https://sketchfab-prod-media.s3.amazonaws.com/archives/f6923917c8014578b1c1cb2b4c249268/glb/2571702c232b4e998543aa796ff95f6d/s.w.a.t._operator-_4k_followers_special_remaster.glb?AWSAccessKeyId=ASIAZ4EAQ242NQVLD4UG&Signature=yIRhxupw%2FiLOI2%2BjFj06LSu4vlc%3D&x-amz-security-token=IQoJb3JpZ2luX2VjEIX%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCWV1LXdlc3QtMSJHMEUCIFjpCLEeENI3%2FbM7XuYU%2FeIEni9tczWtojSNXvd0I4AvAiEAq9HEkmVEiwG1ELSDtZQko1ey5omY%2B6H2guIEDhpCswgqwQUIThAAGgw2Nzg4NzQzNzE4OTIiDLKBwCSUge6O1w6O5iqeBbE4IaDaPOobk93DNB5aNXfDLivriKZPI0ORfHnP348t2R6VCF2kIy1ArqI%2FuN3O2xGPwSgE%2BFjXqgY3cEquejA%2B8P4%2BFetpczDMNmq0XjyuJ9kDVx7I2L%2Fa8QYU8EvUnhFXejIy1S%2FjHWBvthcapg81cAq9TLv7tlpogM%2FNeexL3rpFoOyMdlW8%2Fq3i8AjaN6ATqfiP%2B2UYPs1obgTLtW74IQuUrjHFv0HFvfhQKBTWuQZnKr6Ex1L81l4CSTPqKCms9DVW%2BatYaGT3liW4ZUsEQzYE1YdyYUqu1UbzIW7XZFgHILOFnK%2FDd7r4haoEIXz%2BClia49ZPCQPnHqmldLFCIDBsrl%2FVafvu5a7pUBKAeul5u0%2FfV2n383w7PP%2BvtZWvfADjhqaYv4UOQdxon7wL2B74f12BjSHWmf8lkUw7mpRLY0pGo9OW1XL2o%2FrF64F4SOfYe0O2a2wEr%2Ffzl7oc%2B0IBGSR3dHCbngrpy6y6ptI4kP6C4UQwLcOSyXduLQAL5LyLlNTacnb6uf%2FrQix9UDhmeJ1XHEn27Lj1seaBuXIbVI0Ob8pg4%2BYICGRJKd32H9F29bsM9KDAUhhA8BjcYjLjwb8XCuL41wro8YeyXt4DaZpfpudkjCcVLSRu3J5Wrl%2F6kk24XgkqBYizYccqaO6ExEXcV%2F%2BAFjyKPB%2FCmltjXdRV%2F6ZTCDVNKeZpEQdzdGb1krsVJBXazsixRegXwhZJVCujSY%2FGAGiE97RzQMqO99m4bxLrhRbC%2Bu0f67PhUzGbHG8wJ8pOdgWIjYg%2FK2WSN6qooc%2BXEU%2Br6%2FUbnUMAp%2BYycMfPHrN5XLsuog2N1O2cBCIoDlxXyz1%2BlBAAzaD0HhRnMFRnkc%2BMGDr8SDMzl4Fz%2FnDO%2Fqcpjs4w2eGw2QY6ogH8s1Vyepqz%2F7aCquZ5kX%2FprQ3ApBVTSQWYu67I2iLUwhd6RinpegPe%2BnhCvCd86HFIo3XAo9sUw6R%2BVhsdD8xvkglZrw0z72w2UyU7NmXjUrextGD3VFCSzckxtiRI3z8JnHiubUwc73OEcS1xTRforzCnBBe5xBSYfbK%2BvvB%2B04yyVoOqJaCl%2FvaKv%2FpjiDEs8U15ktj1pAgUuQm6UgbMRsA%3D&Expires=1798060907"
+    },
+    {
+      "id": "asset-weapon-glb",
+      "category": "weapon",
+      "name": "AK-47.glb",
+      "resPath": "res://assets/models/rifle_tactical_4k.glb",
+      "source": "Sketchfab API",
+      "externalUid": "c8af6108004f48f382960373987597ec",
+      "tripoTaskId": "",
+      "resolution": "4K",
+      "polyCount": 500000,
+      "boundingBoxMeters": [
+        0.18,
+        1.15,
+        0.45
+      ],
+      "rotationFixedDeg": 180,
+      "colliderGenerated": "StaticBody3D",
+      "downloadUrl": "https://sketchfab-prod-media.s3.amazonaws.com/archives/c8af6108004f48f382960373987597ec/glb/a532b4be8231452d82c7421c5f4da1ee/ak-47.glb?AWSAccessKeyId=ASIAZ4EAQ242CUP4QQ3H&Signature=4jyL4llQKoK%2Fo2BvFh6F3rW87hE%3D&x-amz-security-token=IQoJb3JpZ2luX2VjEIX%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCWV1LXdlc3QtMSJHMEUCIHaQL3KPQyiIACyPQUn2PloKIPmaIofiTzFLrlC6wVFMAiEAkvomVd0Jx9hvgN9Lqxu1r24jcW6tgI7sUVEOuZk5logqwQUITRAAGgw2Nzg4NzQzNzE4OTIiDAGk1W5CsO5xVAYfuiqeBVJyQEElh%2B9L3L2H1P%2Bpqb%2Fb4NH8XzQYm3ncciCZ0Za86sL1ahYFIjagJ6lZ9GSV6nQksiw%2BmXuFVy5CNZuEAway%2FjMOvZ1FMztrBlx%2B1gQEgNCMDq%2FGR4eCoODZRLBfK9G6UuJkv3voJrqeOd2oozObIaHYgNgpuPB7O6WfsujWrAnyq0EmAdBGEsvF%2BzFXSCH7igMVrAGGhmf%2BHB3EepEeCCopU4QqAGsZzRpcQypFAgJhaDz0p0hjRw0RhUHW77TyFNioJX8TLUqM1SwG%2FXmLhsyIwuImQkyZxOUp1bQPKpStOWmYHG8lxD4%2FL5Bej5ZeubIZ%2F5LRYyCnBjp2uX9fnGzQv8qQIjhIPK5mpb39QGDyZTFrTQTYBz1RtTq67JepnqpENS%2B7u%2F%2FGU7mLDKXetiLwwbXGlD%2BblEOJ8NtJZ0nc3W%2FC9cqF9LjxnmYvHlJNLjZdoS6wUAtTTv1hN2lPmAoROLwi20wQEOPLxyDPlzZPmbtNJ4bcmcLm%2FtDVdDriIQy3Wv3c9aFH5OdzPzXfVOqJiR46FvFGY9Jqj4RRGQgSS8PYUG%2BBDhBuLSyIx4wt1hdwhMgQMLNePcukMCIrttqJQ4AEb69binhyA%2F8ckb6RfbLxAEGu6rADtOkdsHoDr%2Fk4QsEgmPhgQ9LkWph9MyproJNa5tNImtLW1O4n1SP47BmfpGkz2D0%2BIWt%2FlQ4pCSOx5BcdYJRHJ9bDMTvxf83TwVhq%2BSQ2ZR3T7yUvpxM2QVlec0M0jthPAoGrogCvtz%2FBNn881gxxq09aGtiU1QuFHBQdE7mIzQaw5lrTzAYwnfl%2BOlj%2FZme9iTkMJRDsPjlirIPMcrVUecTbF78xCe6wxqX%2FIdYgZ6DDV68vTnEonOgIHzZKtqYP6%2FQwmtmw2QY6ogFwWpizL3l6cfg9R%2BK2sXqVms1M1yqDMp11bKe1qRuEzUn6s2j0lsoBmus9NozeKH1GWo%2FnAinBFViaFYeTc6%2BIwLMuyqtbg240ts%2BRtSFe2MZoW0PK6Ow0X5rNPLXnQ51tU6gZWswd5FuOuMgiebTDReS5w1YqZ3P8Nma%2F9rrYjoKYmHedby03MAy7kBv4yuRe5Ye3fufA74GOrMp1DGwPr7k%3D&Expires=1798060907"
+    },
+    {
+      "id": "asset-weapon-alt-glb",
+      "category": "weapon_alt",
+      "name": "X_Flaming-Scars-UZI.glb",
+      "resPath": "res://assets/models/sidearm_gear_4k.glb",
+      "source": "Sketchfab API",
+      "externalUid": "15a21654a2554f73a2fbdc300ea20cde",
+      "tripoTaskId": "",
+      "resolution": "4K",
+      "polyCount": 224326,
+      "boundingBoxMeters": [
+        0.14,
+        0.42,
+        0.2
+      ],
+      "rotationFixedDeg": 180,
+      "colliderGenerated": "StaticBody3D",
+      "downloadUrl": "https://sketchfab-prod-media.s3.amazonaws.com/archives/15a21654a2554f73a2fbdc300ea20cde/glb/17050d59cc984623ac30f376a9efc724/x_flaming-scars-uzi.glb?AWSAccessKeyId=ASIAZ4EAQ242DC5CPOKK&Signature=GzRpgaqiXdAM2BLngNtuw7laXow%3D&x-amz-security-token=IQoJb3JpZ2luX2VjEIT%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCWV1LXdlc3QtMSJIMEYCIQDg%2BwJyp%2BFWm8SQ6xgzQ03%2Fk8jcOMEdRMFGvpBi%2BYgbQgIhAMp%2Bk6P7WLTEdtDlQthNrRoxqyWfr1hA22EnmYvUVON2KsEFCE0QABoMNjc4ODc0MzcxODkyIgwo4YrHT%2BOVOj4WHssqngVEjVbyf%2FyZ3kGz8SvyDI6hYrpghProL17sJory6jcWH6Tr7VeTsldjcDTwN%2BFnbELQ0dx2Yh5%2FWrsAtr56GFxOkhjAh23ExVbctA2ufF022HipXubKv4pwjud20Nk4u4xnhdDgcx%2BIczusFbsa1VHPxE%2FBbTg1jRMuRIsl6Jf7HzklPzja0aBEWhiu8AvU3i3pLT7SGVWS0wMLkEIuVFfuR9t6pBAD0%2Brim0s%2FgZsK8EOaGJ%2BGAuNKcPrSyFMsv%2F9a6r3aPleUAaKU7Yu0HOuQ6EwhEcZd5ug1stdhedMyk%2Bp5Iq3V1jCXk656M96n70PK10M9IGprHPRHlvtDNEA61NSYVvmSA3PXcpsFParAANbIGKaSp7k7DZU88jZwfI%2BV1sUW4LnmH4ZY9elU8x49C0ovg7w7do%2FqPBZZ9ZnAfgcrsMY2sZZQuuiiJuvpS0NqW9g7LuzZHpAiu3jVEMNAHMXc%2BIM3NEC2BgXyEGsoJthKrH0qDfdMkxTNpfh9xFupbmQLh9cnAkUoCUp6vP8FlILap5D%2FAz9VHZdxuDRRLc%2B70o75fflN8efSBxQX0JETF5YYNP8COWgOWCH4RQRWMM99oREc56mQXSnHfdhXUhPjo0AvC8yS0ksacTE6crhnyNTQQdzDoauwSIEd%2Bxht5lZcsVY32nHQTPOrCy9x2TsvvJU%2BcV9lFcI7gpBuL9QzjiuOzNorUE6%2B6XlOUnLFW7q5EHoNw07ARtzAXJyRy2o1BPN9sBznUjXbtk0jUvv2M58Es43%2FwlAWgC1lvGjmONnMslZLkU5LVWrUR8r7uz2ODKt7QYNvL1SSHBFmEaSnvhXahWlktMSPp4u3migTR%2FOHPqiXXZ5IMGVW7zXP25f2Te%2ByjhMaKU%2BewNi3MKHTsNkGOqEBMFGOwMSFxyCGf6EFwG9gpVnaBC8ixUNteCq2S5xvFBwHA%2F53NpewvoCGO21Qj2GNKuJ5KvyxdUJNdNBa8rOMKXQz2T%2BupbHnNqAnmaZKW1%2BwSuK7Oixu5n7NhHuPRh3RcNbs%2FZnQchRhQ8fpEm2cWeMWjJGc9w66spqOX7yqsdsF%2BJU7v0Hm82SfTjpqrFiCFKTiRmmGe7KJQ297lRzCB1U%3D&Expires=1798060907"
+    },
+    {
+      "id": "asset-boss-glb",
+      "category": "boss",
+      "name": "Heavy_Boss_Colossus_Ultra2M.glb",
+      "resPath": "res://assets/models/boss_apex_4k.glb",
+      "source": "Sketchfab API",
+      "externalUid": "",
+      "tripoTaskId": "",
+      "resolution": "4K",
+      "polyCount": 1850000,
+      "boundingBoxMeters": [
+        6.4,
+        7.2,
+        13.5
+      ],
+      "rotationFixedDeg": 180,
+      "colliderGenerated": "CharacterBody3D",
+      "downloadUrl": ""
+    },
+    {
+      "id": "asset-env-glb",
+      "category": "environment",
+      "name": "Metropolis_District_Road_Kit_Ultra2M.glb",
+      "resPath": "res://assets/models/terrain_environment_4k.glb",
+      "source": "Sketchfab API",
+      "externalUid": "",
+      "tripoTaskId": "",
+      "resolution": "4K",
+      "polyCount": 1620000,
+      "boundingBoxMeters": [
+        512,
+        48,
+        512
+      ],
+      "rotationFixedDeg": 0,
+      "colliderGenerated": "StaticBody3D",
+      "downloadUrl": ""
+    },
+    {
+      "id": "asset-building-glb",
+      "category": "building",
+      "name": "coflel-gnorg-sci-fi-room.glb",
+      "resPath": "res://assets/models/architecture_landmark_4k.glb",
+      "source": "Sketchfab API",
+      "externalUid": "21d6a9c522664ee1b5ba172ced5554f4",
+      "tripoTaskId": "",
+      "resolution": "4K",
+      "polyCount": 1403020,
+      "boundingBoxMeters": [
+        42,
+        68,
+        42
+      ],
+      "rotationFixedDeg": 0,
+      "colliderGenerated": "StaticBody3D",
+      "downloadUrl": "https://sketchfab-prod-media.s3.amazonaws.com/archives/21d6a9c522664ee1b5ba172ced5554f4/glb/5933c622157844f39bd5795ebc0a8635/coflel-gnorg-sci-fi-room.glb?AWSAccessKeyId=ASIAZ4EAQ242EUTL3VET&Signature=4AiaUSJDdQ6NQ%2BnCE3WOYjF3gPI%3D&x-amz-security-token=IQoJb3JpZ2luX2VjEIX%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCWV1LXdlc3QtMSJHMEUCIQD17w2OWuJRgkW9d1iRHleRsQEtU%2FD78SdjEZoY7F9hRQIgMYljAmm0zd6%2BcDswxBXWYyNbFZ8kH4p8cWlIFqKCWm8qwAUITRAAGgw2Nzg4NzQzNzE4OTIiDOzjq7AO9lDZufO7ACqdBeEOESVgUvCp%2FyMy0F12X%2FnSQa%2B889cnMCXYXu35B7LjOLGGDZ8wtBj%2BhUjmB95RAZjG8ByYwJocJ%2BYtCwkwlVBtIMzQ05IM7Idow65NLlvrg3dPX9MdL5IGMAmk31QvplQJrSCB8RQjSQE2%2BGzMCrj3C1pEDkqAjnbwClqy6ybKLHwAqOUVkXkMUwLkeV2l1%2Br2HiNEAnuueJPIAj8%2BqPYXHs6cGIZLi1zEXDHpBf4WA%2BLhMLoe8TkJQ5stUBB5BOGsxa1eUHNa6DzjbymxHkZUougZqpBhu0celV%2FnuRVMgqpTz2V5AbR8BUMe7bG0jAAYUcbyLuYHbhmsyIhI7he6IZ10N%2BgUr47etywI5LhM%2Fn8PgKcZW8%2FYFSlC6MW9BC5YxlP%2FcZdP6hegkLWECsgemZDZSdHpO%2FJDXw5SLxvUema1gcFTbj9vDwePv3zndhMbH%2BS2pYgadPCznBd%2BrQjDr2AA%2FTj5VOAg0dJZ%2BctjjsgJvD4a%2BDVulRxqu2za1jcJzhtnIRySFCF95Lep8oF7BIZmd6%2FA4%2Fb6G9AHs5QGT51Dof28fRDhg8KzkEfHP559hKD%2ByNvtIZcSdwbGKlYnWcW4PrVFxW%2BuJFq1Ft43udoJAmDS2RQKBvkGGIu3EV%2BcqLLRgWQ5AgWL94CUqjNTo%2FFc%2B2Djhy8awz0FH9%2Fox0TkKPxyLSUZvktnNy9y61KbROdX2q8eED8JaUFGoOsf91Fr3XhSxBb7Nz%2B7hFRx1IFuq46HgCc0Nv2CxrsQfHrj0Fm1V5GgVcgRX2MOCa7Z71c7yfkHli8UCCktK57dXYFl89hYATojWb2MQNiNnhlrJHns0NftzmtEdH5HucTUoLxz7xZO4bX%2B3LCptowyXtD8WlbglJCH18UckjC%2B27DZBjqiAeDcmQkfuq5ozFtuLjdIHmfrcpiW7tQuuKpZPssZl3ZQhewNhpK9Vp2MW0tq8L9ie4AWl1Uf20xqJ38fgUd%2FVZTmWbgGEIxWH8l5SrHbeg7LMadtGBCMkXc2mWuToUCfianylEt6ShW%2BZotbVAL0lJcy5Z%2FrAFimjXG6ezPkasLCHMqK%2FiaordRzeGm%2BZ%2FVpjkrdgp81hd6uGMCT%2B2lP9bgo0A%3D%3D&Expires=1798060908"
+    },
+    {
+      "id": "asset-foliage-glb",
+      "category": "foliage",
+      "name": "Realistic_HD_California_fan_palm_15_25.glb",
+      "resPath": "res://assets/models/nature_foliage_4k.glb",
+      "source": "Sketchfab API",
+      "externalUid": "38ac648d0bc949ed831012f93f51c7dc",
+      "tripoTaskId": "",
+      "resolution": "4K",
+      "polyCount": 103270,
+      "boundingBoxMeters": [
+        18,
+        14,
+        18
+      ],
+      "rotationFixedDeg": 0,
+      "colliderGenerated": "StaticBody3D",
+      "downloadUrl": "https://sketchfab-prod-media.s3.amazonaws.com/archives/38ac648d0bc949ed831012f93f51c7dc/glb/40981f2f644a4debb07ea3c268c541e0/realistic_hd_california_fan_palm_1525.glb?AWSAccessKeyId=ASIAZ4EAQ242MTWMFPWX&Signature=%2Bepmk1D3eCd5ysMwIPv1IfmPcfM%3D&x-amz-security-token=IQoJb3JpZ2luX2VjEIX%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCWV1LXdlc3QtMSJHMEUCIQCNS9nwNlYNpm130o%2FJaHjia1tL%2BT8i4xT3EyXuhcD5gAIgAzUaBsUqawOzoDtJRzheSwFPFigK2%2B%2FYWBP7mIiHjjYqwQUIThAAGgw2Nzg4NzQzNzE4OTIiDAGuAYCzD%2Fj%2Fk1NUlyqeBXYkcnKLL6fV%2F%2FbDlpP%2FdCZdZDlckFLpOt%2FJN1BENn2Eq7GQObM%2FtThR3rm2Hk4ZbG1s%2ByJfrsYYUdvBgYyNBKjdyzvngmjLxrG6ofmIm6viU3jhGlbo2xlpOaKjMMn25Oe3%2BF%2BVBwP%2FP027qRgShZl0WW%2F44M%2Bj4GZt9vjKElTgUgEUwY7PiDrljEq24YtAUansS4KeU%2BVliRzo5vgPuTBfitedO%2BRXH8FXO%2BZkE3b37PkoQKeu78ZWFtbhrK5mZRUgkM%2FaL%2BJw45DjgbCxPmpeFuIKEU%2BnPbV01hXumt64nmPM9OmoXFJaoSvIBRptXWDKYS2MsPYt35v3B2BVrtIytiZ4EHECPoJfx5aqM5enQv7Slq4zHo6%2BFzlRGGs2PsshTFpui0mftKut9ENzr6Z6lnQhX4AkA%2BhUp7MYb21IF5JMt25fxITGNapuoUXOqaTMVUM%2BWPREz6x%2Bc0qSlL9g8lIF4GnaCC%2F8Dx0ezMfH4FBi6aTnO05khKAXiMOKRUWfxVr0csJRwxg0YG67iMKc7smSIKsFKsrakCv9hSdFwiCTCwOV8hbvnpQCnJHWORqYW1Z8y83YxC%2BUHxpdsv4IXvoDaYL3FzwKLS8OQmj8ZLbPYgXWnwvomdokO4Lt2YXEwsqHa7k9jkZmy%2Fc7z8LS%2FW4JAMb62FMbJxNFH84k5lihgvjpz7V03aLQ8U2QavPiv7wDz7WH17B6dctZG4vBIkMdqAcYsMWVuyiIxOMr5%2BLDO9Ni6ilHdExipv40%2B6t6rX0R7DoEcdqig0Ll8Csv%2FEnnvzwykn8hEwpEjC5asLuG89q8czqQRA4zQ6czxbl9bOMK9StfeHl6ewHqMcSMRukflxXaqUy4xqim8FXjTT%2FMGAwnItct%2FoqnE98wzNuw2QY6ogFlZ6uoh3NrDfeIP74GnyoS5zlFUOOhmBEMKgB6e6b%2BCOt9KhCOG2%2B77AMrkT3%2BBQSORIIQnTRc10LGC3v82%2FXaY4McRwJ%2BeAivSRCPLMMnGQtV84nYXxSQQ%2BF%2FBSDnjcKrUf7CYj%2Fknm48PLM4dhk1sXwFEurrXdp97huR1f1ZE4J0RjSh%2FgNrgysjDFMZudKbaV6uzeNXTv%2Fj6KYposEZqWo%3D&Expires=1798060908"
+    },
+    {
+      "id": "asset-prop-glb",
+      "category": "prop",
+      "name": "Post-Apocalyptic_Road_Props_Pack_Rusty.glb",
+      "resPath": "res://assets/models/world_props_4k.glb",
+      "source": "Sketchfab API",
+      "externalUid": "f7cf780d94d84ca190008f371abd7bb1",
+      "tripoTaskId": "",
+      "resolution": "4K",
+      "polyCount": 27800,
+      "boundingBoxMeters": [
+        2.4,
+        2.2,
+        2.4
+      ],
+      "rotationFixedDeg": 0,
+      "colliderGenerated": "StaticBody3D",
+      "downloadUrl": "https://sketchfab-prod-media.s3.amazonaws.com/archives/f7cf780d94d84ca190008f371abd7bb1/glb/6ba5c4ddd644406eb13052756d75ad7b/post-apocalyptic_road_props_pack__rusty_assets.glb?AWSAccessKeyId=ASIAZ4EAQ242OJ7MBZTC&Signature=fnZIHEFtFNtufTYufdYU8lZAryw%3D&x-amz-security-token=IQoJb3JpZ2luX2VjEIX%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCWV1LXdlc3QtMSJIMEYCIQCa4bTQ2DUHHYGl2nWUtnvQzhr6k4%2FoR8LJZ4lE0%2FmAuwIhAKMW39eSTOSLat6LVDhoddlyGLdWCSLlXUQW0Pqub452Kr8FCE0QABoMNjc4ODc0MzcxODkyIgzMYasM662I%2FgXgKvsqnAVWiINA19yD8hicaSvrVDdzjLemDB36uaW1rJ2hHUyih7dOu3Uk7XOCXqS8AF1XIqO7Gp6cDffNdBW7rmZKYSUnJ5lrYgJQX95TUp92otsCf40s7l8%2FAqIGluf75xM9RBnYhpFxbY8Renlm9FS2ydnknfPW37ih7l35zQYHdQFFA%2BFTycQbygv%2FHKaZbNPbJj1mmn5x70b64eD%2FXHQOnKYSQF1BT2TtWPg4R880fK7Yw42%2FISHCPcOVx99rYZEm85gaPrAp2r2FT4mdlGhfXWWI9LhH%2FsrpsxS4A3mcqkQEm3nif10x%2B8jlzvXKFVc2XI5NC5gf%2Bw5ojoiCzhqA%2FYrn3K3JnXM2v4klPyPFk80E4j34Zlvfw%2Bqck6L22xjusEh1RdqpNNXU%2Fs1rxrfTcfCmaGDTAUkiFfhI7Ej9FLTf7Y9MQn0tg89fJ5r2Fk3RqgAxYHbvcJCkuMvzf%2FBq97kjJAT67uYRI0guk%2BPZBl7xDLlk%2Bd%2BhHeW2jVFoeGUkhznJ0OLqKV%2F9WEO3hk%2B3oa0Dydwrzf1p5nfatfbk9FU%2FewFfI%2B4qrP3k54yp0abSfJ5waHEAka07WnUrn29l62A7iAWyHZRVBWlem8p9om92h6zGQBLe0Q%2F3DADZdlzxNeTIJ2rBCFcQvV46PhpNLQmt4CK%2Bf%2BCoJMyc3lvKsK%2BOvAVPNH1XH1xraROsGrFIGh369vXf09siIskcDhGT3nBGmO8m%2F%2Fr9lchQmrescTCBEgWrTJ7RhfxvNjQPZ7NVL%2B1L%2BhfzmF8wegJTyTtjEy%2FHdzVM2168ydjiEEL9SzX%2FPUwjTSyrv5r44ct6Ty6s8NJcWnTH%2BVDoalfGm0ZqRMcTxmhKABM79ooVQFy32UwZR3H4MEIEEEWXoSfozjDR27DZBjqhAfWx%2BlRiqiSo5eQRk7WYj9To%2FnqiAChkPqoBcEwAmDiQSO%2FM%2Fa12%2BbULK%2Bv7DqpxjnwxqycfykcvefqKRkbc4qk6ksDuPSc8l4QqOOMZfc%2F5%2F%2FJRCUelysEXZRpo0iIKUasvgEubCkRjycF23BohDtOBgJK3gx1Ddegc%2BQgyR84sq950k%2BcvLrEeTgROimiYOxFF0uLEVPydKvZPJWyqueJ3&Expires=1798060908"
+    },
+    {
+      "id": "asset-aircraft-glb",
+      "category": "aircraft",
+      "name": "Akash_Air_defence.glb",
+      "resPath": "res://assets/models/aerial_unit_4k.glb",
+      "source": "Sketchfab API",
+      "externalUid": "9203b581632f49db9ebceee61ad4d51c",
+      "tripoTaskId": "",
+      "resolution": "4K",
+      "polyCount": 1941943,
+      "boundingBoxMeters": [
+        9.5,
+        4.2,
+        14
+      ],
+      "rotationFixedDeg": 180,
+      "colliderGenerated": "CharacterBody3D",
+      "downloadUrl": "https://sketchfab-prod-media.s3.amazonaws.com/archives/9203b581632f49db9ebceee61ad4d51c/glb/997ff6b26ab74f8c94e2a644b4add305/akash_air_defence.glb?AWSAccessKeyId=ASIAZ4EAQ242LAD6FJJS&Signature=gsoyQn47FzXQbE10915v3OgyCUM%3D&x-amz-security-token=IQoJb3JpZ2luX2VjEIX%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCWV1LXdlc3QtMSJHMEUCIQChQ9Nu215PSFnm2JNFgLnUXQi%2BSw6o4MXPKdborqd5NQIgMvRHGPUh3YLZ8eRmaPzMTxJn9dlM%2BZmIvVPXXlSsBHMqwQUIThAAGgw2Nzg4NzQzNzE4OTIiDKeSjFnoy1Skmz0qRSqeBTCbuTaNtOVx0yxhk1GH9FGrOtyVE6IhA2uW2U2hxC9Bqdt3B%2BMGUjoBWCoZsZOGe2aaPRSgHeYiHJE2l7G3ketUGGSrr40v8mBKtQeCgIuJ64bMNXiN%2BYsyar5jxMZLTMgei6He%2FVXDZqrWz8osKV6LwVLyF428vg6tm2yiVTSLzW%2FPxc4iMJ9sHIfbVkA9peHti4Oj9JbhEdgp2Cj4WopJZFNxe8M6bXFkvVbunXt5IUZH%2Fe3x6JgKJXy4xszJ46vQAXBJQwv5B6ToeU6gvb3IvNrGuTrkx7DSQWarteDDyEBVo19HeC%2Fnz9jGyOQfdHSi9MB26LDRvISVfWucuaSeHO6Glr553XpnYZr2XV0NKsNjXnHkBWqC7WeAbiPQKhbno9R37u4WO%2FJ%2FC9x9pJWOYJCja7Wf4gP0ausJi2jftSfmS3q2ccon23OSmZzL7e2uPdXDVrgheYLKMurLuakNVFA%2BohVGyPNrAXQ%2Fy3ZIrcz3FLT5aXmsh5Z1VRoAVwwhhAJshGWQ1Tqkq1Gg1MKKfHDRDwB73xdLjzb%2FaXEQpL53IWdNbFoGd9IpTpTzGXY4Quy9dZBMkOo3QQGlO6fR8OzYCNYOR9uUsntetxxBPAmOuzKZ61BPREKvZ8lhGu96gg%2Bkj4MZLtjs1dMY8eMkR1LJjsP1AztXmPPU5eOIcRsuis6lJtrLEU6QzQQg2Ls%2FvOt2CJ0cai%2BtYiXZjeQRCpD3vTC6eAnXgiuHrW7T5E55cZMKl95Kh2j2pAh6X4DM3ieECIyf7pAb97aKAA9TmcasoNZfokZFyZERZZaf0ZBE1%2FhVAAXepON1jk9DzEMY5LnlC9%2BQtx4AeF5fyfQVFRgKNQW%2BoxXEugXWVFTq9KLyOaFdM8CiiDmKuUEwhOaw2QY6ogFGAPjtalXtRMpLhA9vLGOg1TMkpeabFabhH09Wi1kNIFFGhRMN8VtFjBVp%2B1WVep7j4mCEqUhz8qNx00RkC%2FwSqk7DUNPqLJyC%2FK%2BS6z9Wrj6xD3xiyUrLgu%2BfpLQVoHKDceSuGu79LvQRCocxM2zvVgCR9NzoeIcM7C3F3RINHqZU0bgWzGsUzxQDfglCCUy11npimOaDzQOPB0X3fuM2XUU%3D&Expires=1798060908"
+    },
+    {
+      "id": "asset-audio-sfx",
+      "category": "audio",
+      "name": "Dynamic_World_Ambience.wav",
+      "resPath": "res://assets/audio/ambient_sfx.wav",
+      "source": "Audio Library",
+      "externalUid": "",
+      "tripoTaskId": "",
+      "resolution": "4K",
+      "polyCount": 0,
+      "boundingBoxMeters": [
+        0,
+        0,
+        0
+      ],
+      "rotationFixedDeg": 0,
+      "colliderGenerated": "AudioStreamPlayer3D",
+      "downloadUrl": ""
+    },
+    {
+      "id": "asset-audio-weapons",
+      "category": "audio",
+      "name": "Combat_Ballistics_Impacts_3D.wav",
+      "resPath": "res://assets/audio/combat_weapons.wav",
+      "source": "Audio Library",
+      "externalUid": "",
+      "tripoTaskId": "",
+      "resolution": "4K",
+      "polyCount": 0,
+      "boundingBoxMeters": [
+        0,
+        0,
+        0
+      ],
+      "rotationFixedDeg": 0,
+      "colliderGenerated": "AudioStreamPlayer3D",
+      "downloadUrl": ""
+    },
+    {
+      "id": "asset-audio-athan",
+      "category": "audio",
+      "name": "Makkah_Al_Mukarramah_Athan.wav",
+      "resPath": "res://assets/audio/makkah_athan.wav",
+      "source": "Audio Library",
+      "externalUid": "",
+      "tripoTaskId": "",
+      "resolution": "4K",
+      "polyCount": 0,
+      "boundingBoxMeters": [
+        0,
+        0,
+        0
+      ],
+      "rotationFixedDeg": 0,
+      "colliderGenerated": "AudioStreamPlayer3D",
+      "downloadUrl": ""
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+extends Node3D
+class_name Sector_14_08_Logic
+
+const SECTOR_ID := "14_08"
+const BIOME := "SunscorchedMesa"
+const REGION_PACK_ID := 3
+var sector_active: bool = false
+
+func _ready() -> void:
+	sector_active = true
+
+func get_sector_metadata() -> Dictionary:
+	return { "id": SECTOR_ID, "biome": BIOME, "pack": REGION_PACK_ID }
